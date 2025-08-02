@@ -1,0 +1,187 @@
+body {
+    font-family: 'Hind Siliguri', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+.invoice-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    background: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.invoice-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 3px solid #000;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.company-info {
+    flex-grow: 1;
+}
+
+.company-name {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin: 0;
+}
+
+.company-slogan {
+    font-size: 1.1em;
+    margin: 5px 0;
+    background-color: #ffc107;
+    padding: 3px 8px;
+    display: inline-block;
+}
+
+.company-address, .company-contact {
+    margin: 3px 0;
+}
+
+.customer-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.customer-info p {
+    margin: 5px 0;
+}
+
+.customer-info input {
+    border: none;
+    border-bottom: 1px dotted #888;
+    padding: 3px;
+    margin-left: 5px;
+}
+
+#items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#items-table th, #items-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+#items-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+#items-table .s-no { width: 8%; }
+#items-table .particulars { width: 42%; text-align: left; }
+#items-table .rate, #items-table .qty, #items-table .amount { width: 15%; }
+
+#items-table input {
+    width: 95%;
+    border: none;
+    padding: 5px;
+}
+
+#addRowBtn {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.summary-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid #000;
+}
+
+.total-in-words p, .calculation p {
+    margin: 8px 0;
+}
+
+.calculation {
+    width: 250px;
+}
+
+.calculation input {
+    width: 80px;
+    text-align: right;
+    border: 1px solid #ccc;
+    padding: 3px;
+}
+
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ccc;
+}
+
+.terms {
+    width: 60%;
+}
+
+.terms ol {
+    padding-left: 20px;
+    font-size: 0.9em;
+}
+
+.signature {
+    width: 30%;
+    text-align: center;
+}
+
+.pdf-options {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.pdf-options label {
+    margin: 0 10px;
+}
+
+#generatePDF {
+    display: block;
+    width: 200px;
+    margin: 30px auto 0;
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+.hide-for-pdf {
+    display: none !important;
+}

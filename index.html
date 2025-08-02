@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siron Motors - Cash Memo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="invoice-header">
+            <div class="logo">SM</div>
+            <div class="company-info">
+                <h1 class="company-name">সিরন মটরস</h1>
+                <p class="company-slogan">সকল প্রকার গিয়ার বক্স যত্ন সহকারে রিপিয়ার করা হয়।</p>
+                <p class="company-address">রাবনা বাইপাস, রসুলপুর, টাঙ্গাইল।</p>
+                <p class="company-contact"><strong>Email:</strong> mdsironkhan2019@gmail.com | <strong>Phone:</strong> +88 01776 443 622, +88 01854 129 716</p>
+            </div>
+        </div>
+
+        <div class="customer-info">
+            <div class="info-left">
+                <p><strong>Bill No:</strong> <input type="text" id="billNo" placeholder="Enter Bill No."></p>
+                <p><strong>To:</strong> <input type="text" id="customerName" placeholder="Customer Name"></p>
+                <p><strong>Address:</strong> <input type="text" id="customerAddress" placeholder="Customer Address"></p>
+            </div>
+            <div class="info-right">
+                <p><strong>Date:</strong> <input type="date" id="date"></p>
+                <p><strong>Vehicle No:</strong> <input type="text" id="vehicleNo" placeholder="Vehicle No."></p>
+                <p><strong>Meter Reading:</strong> <input type="text" id="meterReading" placeholder="Meter Reading"></p>
+            </div>
+        </div>
+
+        <table id="items-table">
+            <thead>
+                <tr>
+                    <th class="s-no">S. No.</th>
+                    <th class="particulars">Particulars</th>
+                    <th class="rate">Rate</th>
+                    <th class="qty">Qty</th>
+                    <th class="amount">Amount</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                <tr>
+                    <td class="s-no">1</td>
+                    <td class="particulars"><input type="text" placeholder="Enter item description"></td>
+                    <td class="rate"><input type="number" placeholder="0"></td>
+                    <td class="qty"><input type="number" placeholder="0"></td>
+                    <td class="amount">0.00</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <button id="addRowBtn">Add Row</button>
+
+        <div class="summary-section">
+            <div class="total-in-words">
+                <p><strong>Total in words:</strong> <span id="totalInWords"></span></p>
+            </div>
+            <div class="calculation">
+                <p><strong>Subtotal:</strong> <span id="subtotal">0.00</span></p>
+                <p><strong>Discount:</strong> <input type="number" id="discount" placeholder="0"></p>
+                <p><strong>Grand Total:</strong> <span id="grandTotal">0.00</span></p>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <div class="terms">
+                <p><strong>Terms & Conditions:</strong></p>
+                <ol>
+                    <li>Goods once sold will not be taken back.</li>
+        
+                    <li>All disputes are subject to Tangail jurisdiction only.</li>
+                </ol>
+            </div>
+            <div class="signature">
+                <p>For সিরন মটরস</p>
+                <br><br>
+                <p>Authorised Signatory</p>
+            </div>
+        </div>
+
+        <div class="pdf-options">
+            <label for="paperSize">Paper Size:</label>
+            <select id="paperSize">
+                <option value="a4">A4</option>
+                <option value="letter">Letter</option>
+                <option value="legal">Legal</option>
+            </select>
+            <label for="printColor">Print Color:</label>
+            <input type="color" id="printColor" value="#000000">
+        </div>
+
+        <button id="generatePDF">Generate PDF</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
